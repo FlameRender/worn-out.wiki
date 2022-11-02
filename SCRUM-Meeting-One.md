@@ -10,5 +10,6 @@ Today we showed the SCRUM master the progress on our project. The current state 
 * Sensing divide in group. Need more team work.
 * Missing a create outfit button
 * Be more versed in all areas (Khoi shouldn't be the only one aware of reacts functionality)
+* Add an implemented column to the progress board (SCRUM Master likes it simple still though)
 
 
