@@ -3,11 +3,12 @@ Today we showed the SCRUM master the progress on our project. The current state 
 
 # Notes From Scrum Master
 
-* Be prepared to show a working prototype even if its not looking up to par.
-* Adjust Milestones for SPRINT 1 and Sprint 2.
-* Potentially only use branches to solve issues .
+* Be prepared to show a working prototype even if its less visually pleasing
+* Adjust Milestones to SPRINT 1 and Sprint 2.
+* Potentially only use branches to solve issues. (using separate branches is an odd way to do it)
 * More pull requests to close issues.
 * Sensing divide in group. Need more team work.
 * Missing a create outfit button
+* Be more versed in all areas (Khoi shouldn't be the only one aware of reacts functionality)
 
 
