@@ -1,6 +1,9 @@
 # Details
 Today we showed the SCRUM master the progress on our project. The current state is lacking shape as a prototype and more of just an image.
 
+Date: Nov 1st 2022 12:45pm
+Attendees: Troy Wisdom, Greyson Holmes  
+
 # Notes From Scrum Master
 
 * Be prepared to show a working prototype even if its less visually pleasing.
