@@ -14,10 +14,3 @@ Attendees: Troy Wisdom, Greyson Holmes
 * Missing a create outfit button.
 * Be more versed in all areas. (Khoi shouldn't be the only one aware of reacts functionality)
 * Add an implemented column to the progress board. (SCRUM Master likes it simple still though)
-
-
-@barrycumbie comments: 
-
-- date / time
-- title: Sprint 01 Stand Up Mtg
-- attendees: TW & GH
