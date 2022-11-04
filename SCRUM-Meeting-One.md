@@ -13,4 +13,8 @@ Today we showed the SCRUM master the progress on our project. The current state 
 * Add an implemented column to the progress board. (SCRUM Master likes it simple still though)
 
 
+@barrycumbie comments: 
 
+- date / time
+- title: Sprint 01 Stand Up Mtg
+- attendees: TW & GH
