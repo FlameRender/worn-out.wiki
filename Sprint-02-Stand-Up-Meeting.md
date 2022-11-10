@@ -1,4 +1,5 @@
 # Details
+Today we had our second stand up meeting with the SCRUM master. In this meeting we focused on the user story, current deployment, and future design.
 
 * **Members** Present: Khoi Nguyen, Troy Wisdom, Greyson Holmes
 * **Date:** Nov 11 2022
