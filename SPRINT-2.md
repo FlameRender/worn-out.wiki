@@ -1,4 +1,0 @@
-# Details
-
-#SCRUM MASTER NOTES
-
